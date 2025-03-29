@@ -32,7 +32,7 @@
 
 ## Metodología o mecánica de trabajo
 
-- **Franja obligatoria de trabajo:** Todos los lunes de 7:00 p.m. a 8:00 p.m. nos reuniremos de manera virtual por Google Meet. La asistencia es obligatoria para todos los miembros.
+- **Franja obligatoria de trabajo:** Todos los lunes de 7:00 p.m. a 8:00 p.m. nos reuniremos de manera virtual por Zoom. La asistencia es obligatoria para todos los miembros.
 
 - **Reuniones adicionales:** Se convocarán reuniones adicionales si el equipo lo considera necesario. Estas serán acordadas por mayoría y con al menos 24 horas de antelación.
 
