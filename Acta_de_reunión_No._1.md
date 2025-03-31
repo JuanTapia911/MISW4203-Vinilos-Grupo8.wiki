@@ -49,6 +49,5 @@ Llevar a cabo la primera sesión de trabajo del equipo con el fin de establecer 
 Todos los integrantes manifestaron su disposición para trabajar de forma colaborativa, cumpliendo con los acuerdos definidos y aportando al desarrollo del contrato de equipo y del proyecto en general.
 
 ---
-
-**Firma virtual de los integrantes:**  
+ 
 _(Aceptado por todos los miembros mediante confirmación en canal de comunicación oficial)_
