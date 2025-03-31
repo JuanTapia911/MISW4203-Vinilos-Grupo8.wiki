@@ -113,9 +113,9 @@
 
 |Listado de Tareas|
 |--|
-|- Diseñar La interfaz de detalle de artista|
-|- implementar la Vista detalle de artista|
-|- Consumir Servicio para el detalle de artista|
+|- Diseñar La interfaz de Listado de coleccionista|
+|- implementar la Vista Listado de Coleccionista|
+|- Consumir Servicio para obtener el listado de coleccionistas|
 |- Crear pruebas Unitarias|
 
 <br/>
@@ -138,9 +138,9 @@
 
 |Listado de Tareas|
 |--|
-|- Diseñar La interfaz de detalle de artista|
-|- implementar la Vista detalle de artista|
-|- Consumir Servicio para el detalle de artista|
+|- Diseñar La interfaz de detalle de coleccionista|
+|- implementar la Vista detalle de coleccionista|
+|- Consumir Servicio para obtener el detalle de coleccionista|
 |- Crear pruebas Unitarias|
 
 <br/>
@@ -162,9 +162,9 @@
 
 |Listado de Tareas|
 |--|
-|- Diseñar La interfaz de detalle de artista|
-|- implementar la Vista detalle de artista|
-|- Consumir Servicio para el detalle de artista|
+|- Diseñar La interfaz de detalle de crear un álbum|
+|- implementar la Vista creacion de Album|
+|- Consumir Servicio para crear Album|
 |- Crear pruebas Unitarias|
 
 <br/>
@@ -186,9 +186,9 @@
 
 |Listado de Tareas|
 |--|
-|- Diseñar La interfaz de detalle de artista|
-|- implementar la Vista detalle de artista|
-|- Consumir Servicio para el detalle de artista|
+|- Diseñar La interfaz de Asociar Tracks con un álbum|
+|- implementar la Vista Asociar Tracks con un álbum|
+|- Consumir Servicio para agregar un track a un album|
 |- Crear pruebas Unitarias|
 
 <br/>
