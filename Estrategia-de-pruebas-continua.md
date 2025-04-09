@@ -1,5 +1,3 @@
-## Estrategia de Pruebas Continuas
-
 ### 1. Objetivo de la Estrategia
 
 Esta estrategia tiene como objetivo garantizar la calidad funcional y técnica de la aplicación móvil **Vinilos**, alineándose con los principios de **pruebas continuas** dentro del desarrollo ágil. Asegura que las historias de usuario implementadas en la iteración 1 se comporten según lo esperado, y que la calidad se mantenga durante el ciclo de desarrollo.
