@@ -59,3 +59,17 @@ Un diseño claro que se adapta a las buenas prácticas de desarrollo Android mod
 
 ## Diagrama de Clases
 ![diagrama_clases](https://github.com/user-attachments/assets/d4978177-3814-49ce-9424-6993e0386bac)
+## Diagrama de paquetes
+### Estructura
+├── model               → Modelos de datos: Album, Artista, Pista...  
+├── ui  
+│   ├── album           → Fragments relacionados a álbumes  
+│   ├── artista         → Fragments de artistas  
+│   ├── coleccionista   → Fragments de coleccionistas  
+│   └── MainActivity  
+├── viewmodel           → ViewModels: AlbumViewModel, etc.  
+├── data                → Repositorios  
+├── network             → Servicios
+![paquetes](https://github.com/user-attachments/assets/b3b847b0-a924-4ef2-bb28-c7da581b5009)
+
+
