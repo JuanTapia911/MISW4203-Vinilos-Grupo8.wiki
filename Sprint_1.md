@@ -4,19 +4,19 @@ La aplicación móvil de Vinilos está desarrollada utilizando el patrón arquit
 
 El sistema está organizado en cuatro capas principales:
 
-Capa de Presentación (UI)
+- Capa de Presentación (UI)
 Contiene los Fragments responsables de mostrar la interfaz al usuario y de observar los datos expuestos por los ViewModel. Está compuesta por un único Activity (MainActivity) que actúa como contenedor de navegación para múltiples Fragments, permitiendo una navegación modular y flexible. Esta capa no contiene lógica de negocio.
 
-Capa de ViewModel
+- Capa de ViewModel
 Los ViewModel sirven como intermediarios entre la UI y la capa de datos. Mantienen el estado de la interfaz de usuario, exponen datos reactivos usando LiveData y delegan las operaciones al repositorio correspondiente. Cada ViewModel está asociado a una funcionalidad específica, como AlbumViewModel, ArtistaViewModel, o ColeccionistaViewModel.
 
-Capa de Repositorio
+- Capa de Repositorio
 Los repositorios encapsulan el acceso a los datos, ya sea desde servicios de red o, en iteraciones futuras, desde almacenamiento local. Proveen una interfaz limpia para que los ViewModel puedan acceder a los datos sin conocer los detalles de la fuente. Implementan toda la lógica necesaria para llamar a los endpoints REST proporcionados por el backend web existente.
 
-Capa de Servicios (API)
+- Capa de Servicios (API)
 Los servicios están definidos como interfaces que describen los endpoints REST públicos del backend web. Esta capa se comunica directamente con la API y retorna los modelos necesarios.
 
-+ Tecnologías utilizadas
+## Tecnologías utilizadas
 Kotlin como lenguaje principal de desarrollo
 
 AndroidX + Jetpack Architecture Components
@@ -31,11 +31,11 @@ Fragment + Navigation Component para el flujo de navegación
 
 Mínimo SDK: Android Lollipop (API 21).
 
-📄 Historias de usuario cubiertas
+## Historias de usuario cubiertas  
 En tres iteraciones se implementarán las historias de usuario del 1 al 8, las cuales están completamente cubiertas por este diseño arquitectónico:
-Sprint 1: HU01 y HU02.
-Sprint 2: HU03, HU04 y HU05.
-Sprint 3: HU06, HU07 y HU08.
+- Sprint 1: HU01 y HU02.
+- Sprint 2: HU03, HU04 y HU05.
+- Sprint 3: HU06, HU07 y HU08.
 
 Listar, ver detalle y crear álbumes
 
@@ -46,8 +46,7 @@ Listar y ver detalle de coleccionistas
 Agregar pistas (tracks) a álbumes
 
 Cada historia tiene al menos un Fragment, ViewModel y acceso a datos mediante Repositorio y Servicio API.
-
-🧠 Justificación del diseño
+## Justificación del diseño
 El uso de MVVM combinado con Navigation Component permite:
 
 Separación de responsabilidades y alta cohesión
@@ -59,3 +58,4 @@ Pruebas unitarias y automatizadas más efectivas
 Un diseño claro que se adapta a las buenas prácticas de desarrollo Android moderno
 
 ## Diagrama de Clases
+![diagrama_clases](https://github.com/user-attachments/assets/d4978177-3814-49ce-9424-6993e0386bac)
