@@ -61,5 +61,21 @@ Un diseño claro que se adapta a las buenas prácticas de desarrollo Android mod
 ![diagrama_clases](https://github.com/user-attachments/assets/d4978177-3814-49ce-9424-6993e0386bac)
 ## Diagrama de paquetes
 ![paquetes](https://github.com/user-attachments/assets/b3b847b0-a924-4ef2-bb28-c7da581b5009)
+## Diagrama de componentes
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/9825d156-fe63-4f91-b596-af382d89ef20" alt="Diagrama de componentes" width="600"/>
+</p>
+
+Historia de Usuario | Componentes involucrados
+--|--
+Listar álbumes | FragmentListaAlbumes, AlbumViewModel, RepositorioAlbum, ServicioAlbum
+Ver detalle de álbum | FragmentDetalleAlbum, AlbumViewModel, RepositorioAlbum, ServicioAlbum
+Crear álbum | FragmentCrearAlbum, AlbumViewModel, RepositorioAlbum, ServicioAlbum
+Listar artistas | FragmentListaArtistas, ArtistaViewModel, RepositorioArtista, ServicioArtista
+Ver detalle de artista | FragmentDetalleArtista, ArtistaViewModel, RepositorioArtista, ServicioArtista
+Listar coleccionistas | FragmentListaColeccionistas, ColeccionistaViewModel, RepositorioColeccionista, ServicioColeccionista
+Ver detalle de coleccionista | FragmentDetalleColeccionista, ColeccionistaViewModel, RepositorioColeccionista, ServicioColeccionista
+Agregar pistas a álbum | FragmentAgregarPista, AlbumViewModel, RepositorioAlbum, ServicioAlbum
+
 
 
