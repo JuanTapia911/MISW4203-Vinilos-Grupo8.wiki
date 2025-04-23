@@ -1,3 +1,25 @@
+### 1. Aplicación bajo prueba
+#### 1.1 Nombre de la aplicación: La aplicación bajo pruebas es Vinilos móvil.
+#### 1.2 Versión de la aplicación: 0.0.0
+#### 1.3 Descripción: La aplicación móvil Vinilos es un cliente Android desarrollado en Kotlin, que permite a los usuarios consultar, crear y explorar información relacionada con álbumes, artistas, tracks y coleccionistas musicales. Esta aplicación consume una API REST existente provista por una aplicación web, y sigue el patrón arquitectónico MVVM.
+#### 1.4 Listado de funcionalidades: A continuación se enumeran las funcionalidades implementadas y bajo prueba en la iteración 1, correspondientes a las historias de usuario 1 a 8:
+
+* Listado de álbumes
+* Visualización del detalle de un álbum
+* Creación de un nuevo álbum
+* Listado de artistas
+* Visualización del detalle de un artista
+* Listado de coleccionistas
+* Visualización del detalle de un coleccionista
+* Adición de pistas (tracks) a un álbum
+#### 1.5 Diagrama de arquitectura
+* Diagrama de componentes
+* Modelo de datos
+* Modelo GUI
+![figma](https://github.com/user-attachments/assets/8e6eba20-a9f0-4669-a5b5-e2894e5d9e85)
+
+
+
 ### 1. Objetivo de la Estrategia
 
 Esta estrategia tiene como objetivo garantizar la calidad funcional y técnica de la aplicación móvil **Vinilos**, alineándose con los principios de **pruebas continuas** dentro del desarrollo ágil. Asegura que las historias de usuario implementadas en la iteración 1 se comporten según lo esperado, y que la calidad se mantenga durante el ciclo de desarrollo.
