@@ -19,7 +19,7 @@ A continuación se enumeran las funcionalidades implementadas y bajo prueba en l
 * Diagrama de componentes
 * Modelo de datos
 * Modelo GUI
-![figma](https://github.com/user-attachments/assets/8e6eba20-a9f0-4669-a5b5-e2894e5d9e85)
+![GUI](https://github.com/user-attachments/assets/c476eee9-4c17-4292-8100-0b92ec965614)
 
 
 ## 2 Contexto de la estrategia de pruebas
