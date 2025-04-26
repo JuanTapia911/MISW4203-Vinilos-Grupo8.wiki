@@ -16,8 +16,12 @@ A continuación se enumeran las funcionalidades implementadas y bajo prueba en l
 * Visualización del detalle de un coleccionista
 * Adición de pistas (tracks) a un álbum
 ### 1.5 Diagrama de arquitectura
+* Diagrama de clases
+![diagrama_clases](https://github.com/user-attachments/assets/2a2fa05b-c6b8-427b-8284-6e942bab17a6)
+* Diagrama de paquetes
+![diagrama_paquetes](https://github.com/user-attachments/assets/c65b0676-c1a8-46b2-b466-f800dc25caea)
 * Diagrama de componentes
-* Modelo de datos
+![diagrama_componentes](https://github.com/user-attachments/assets/91af55af-5e3f-4bbb-ba0a-003734dfe341)
 * Modelo GUI
 ![GUI](https://github.com/user-attachments/assets/c476eee9-4c17-4292-8100-0b92ec965614)
 
