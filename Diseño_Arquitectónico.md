@@ -58,13 +58,13 @@ Pruebas unitarias y automatizadas más efectivas
 Un diseño claro que se adapta a las buenas prácticas de desarrollo Android moderno
 
 ## Diagrama de Clases
-![diagrama_clases](https://github.com/user-attachments/assets/d4978177-3814-49ce-9424-6993e0386bac)
+![diagrama_clases](https://github.com/user-attachments/assets/2a2fa05b-c6b8-427b-8284-6e942bab17a6)
+
 ## Diagrama de paquetes
-![paquetes](https://github.com/user-attachments/assets/b3b847b0-a924-4ef2-bb28-c7da581b5009)
+![diagrama_paquetes](https://github.com/user-attachments/assets/c65b0676-c1a8-46b2-b466-f800dc25caea)
+
 ## Diagrama de componentes
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/9825d156-fe63-4f91-b596-af382d89ef20" alt="Diagrama de componentes" width="600"/>
-</p>
+![diagrama_componentes](https://github.com/user-attachments/assets/91af55af-5e3f-4bbb-ba0a-003734dfe341)
 
 Historia de Usuario | Componentes involucrados
 --|--
