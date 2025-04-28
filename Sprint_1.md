@@ -3,3 +3,4 @@
 # [Acta de Reunión No. 3](Acta_de_Reunión_No._3)
 # [Acta de Reunión No. 4](Acta_de_Reunión_No._4)
 # [Retrospectiva](Retrospectiva)
+# [Release 0.0.0](https://github.com/JuanTapia911/MISW4203-Vinilos-Grupo8/releases/tag/0.0.0)
