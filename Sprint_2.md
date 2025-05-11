@@ -1,0 +1,6 @@
+# [Diseño Arquitectónico](Diseño_Arquitectónico)
+# [Estrategia de Pruebas continua](https://github.com/JuanTapia911/MISW4203-Vinilos-Grupo8/wiki/Estrategia-de-pruebas-continua)
+# [Acta de Reunión No. 5](Acta_de_Reunión_No._5)
+# [Acta de Reunión No. 6](Acta_de_Reunión_No._6)
+# [Retrospectiva](Retrospectiva)
+# [Release 1.0.0](https://github.com/JuanTapia911/MISW4203-Vinilos-Grupo8/releases/tag/1.0.0)
