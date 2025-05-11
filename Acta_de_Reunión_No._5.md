@@ -2,7 +2,7 @@
 
 **Fecha:** 28 de abril de 2025  
 **Duración:** 1 hora  
-**Participantes:** [Nombres del equipo]  
+**Participantes:** Sergio Gelvez, Nestor Martinez, Alberto Silva, Juan Tapia  
 **Sprint:** Sprint 2
 
 ## Objetivo
