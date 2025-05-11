@@ -155,7 +155,7 @@
 |Id|[HU07](HU07)|
 |Nombre |Crear un álbum|
 |Resumen|Como coleccionista quiero agregar un álbum al listado|
-|Puntos de HU|7|
+|Puntos de HU|5|
 |Sprint|Sprint 3|
 
 <br/>
@@ -179,7 +179,7 @@
 |Id|[HU08](HU08)|
 |Nombre |Asociar Tracks con un álbum|
 |Resumen|Como collecionista quiero agregar tracks a un álbum para actualizar el catálogo|
-|Puntos de HU|7|
+|Puntos de HU|5|
 |Sprint|Sprint 3|
 
 <br/>
