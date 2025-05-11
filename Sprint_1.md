@@ -1,5 +1,5 @@
 # [Diseño Arquitectónico](Diseño_Arquitectónico)
-# [Estrategia de Pruebas continua](https://github.com/JuanTapia911/MISW4203-Vinilos-Grupo8/wiki/Estrategia-de-pruebas-continua)
+# [Estrategia de Pruebas continua](https://github.com/JuanTapia911/MISW4203-Vinilos-Grupo8/wiki/Estrategia-de-pruebas-continua-sprint-1)
 # [Acta de Reunión No. 3](Acta_de_Reunión_No._3)
 # [Acta de Reunión No. 4](Acta_de_Reunión_No._4)
 # [Retrospectiva](Retrospectiva-1)
