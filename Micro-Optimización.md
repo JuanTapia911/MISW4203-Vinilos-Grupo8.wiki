@@ -1,4 +1,4 @@
-## Optimización del rendimiento y uso de recursos
+# Optimización del rendimiento y uso de recursos
 
 Durante la implementación de las historias de usuario del Sprint 2, se incorporaron mejoras técnicas enfocadas en la eficiencia del consumo de red y el uso de memoria. Aunque se trató de una iteración centrada en funcionalidades nuevas, aplicamos desde el inicio prácticas que contribuyen a la estabilidad y desempeño de la aplicación.
 
