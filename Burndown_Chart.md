@@ -4,7 +4,7 @@ la construcción del gráfico, debido a que fue la semana de planeación.
 
 ![burndownchart](https://github.com/user-attachments/assets/5f8da222-bbe2-44e6-a497-ea9bda015a6d)
 
-Reflexión sobre la estimación – Iteración 1
+# Reflexión sobre la estimación – Iteración 1
 1. Resumen de estimaciones
 Total de puntos planeados: 6
 
