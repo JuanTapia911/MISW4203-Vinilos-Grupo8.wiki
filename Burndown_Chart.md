@@ -6,21 +6,19 @@ la construcción del gráfico, debido a que fue la semana de planeación.
 
 # Reflexión sobre la estimación – Iteración 1
 1. Resumen de estimaciones
-Total de puntos planeados: 6
-
+Total de puntos planeados: 6  
 Historias seleccionadas: HU01 (3 pts), HU02 (3 pts)
 
-
-2. Resultados reales
+2. Resultados reales:
 Puntos efectivamente completados: 6
 Tareas subestimadas o no contempladas: No se completaron todas las pruebas.
 
-3. Análisis de desviaciones
+3. Análisis de desviaciones:
 Las pruebas demoraron más tiempo del estimado
 
-4. Aprendizajes
+4. Aprendizajes:
 Debemos realizar las pruebas con tiempo.
 
-5. Mejoras para futuros sprints
+5. Mejoras para futuros sprints:
 Incluir estimaciones también para tareas de pruebas y documentación
 Refinar historias antes de asignar puntos
