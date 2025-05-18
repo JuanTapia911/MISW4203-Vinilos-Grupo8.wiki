@@ -1,6 +1,6 @@
 #  Retrospectiva Sprint 2 — Técnica KALM
 
-**Fecha de publicación:** 18 de mayo de 2025  
+**Fecha de publicación:** 13 de mayo de 2025  
 **Equipo:** Team8
 **Sprint:** 2  
 **Técnica usada:** KALM (Keep, Add, Less, More)
