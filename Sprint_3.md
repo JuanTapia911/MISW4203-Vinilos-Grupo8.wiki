@@ -5,4 +5,4 @@
 # [Acta de Reunión No. 7](Acta_de_Reunión_No._7)
 # [Acta de Reunión No. 8](Acta_de_Reunión_No._8)
 # [Retrospectiva](Retrospectiva_3)
-# [Release 2.0.0](https://github.com/JuanTapia911/MISW4203-Vinilos-Grupo8/releases/tag/2.0.0)
+# [Release 3.0.0](https://github.com/JuanTapia911/MISW4203-Vinilos-Grupo8/releases/tag/2.0.0)
